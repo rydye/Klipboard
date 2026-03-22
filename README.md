@@ -1,0 +1,3 @@
+# Klipboard
+
+Initial project setup.
